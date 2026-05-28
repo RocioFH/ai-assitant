@@ -1,0 +1,33 @@
+{
+  "routes": [
+    {
+      "route_id": "R1",
+      "name": "Downtown Express",
+      "stops": ["Central Station", "City Mall", "Tech Park Gate", "Tata 4 Campus"],
+      "schedule": {
+        "morning": ["07:00", "07:30", "08:00", "08:30", "09:00"],
+        "evening": ["17:00", "17:30", "18:00", "18:30", "19:00"]
+      },
+      "frequency": "Every 30 minutes during peak hours"
+    },
+    {
+      "route_id": "R2",
+      "name": "Suburban Connector",
+      "stops": ["North Residency", "Green Park", "Hospital Junction", "Tata 4 Campus"],
+      "schedule": {
+        "morning": ["06:45", "07:15", "07:45", "08:15", "08:45"],
+        "evening": ["17:15", "17:45", "18:15", "18:45", "19:15"]
+      },
+      "frequency": "Every 30 minutes during peak hours"
+    },
+    {
+      "route_id": "R3",
+      "name": "Campus Shuttle",
+      "stops": ["Main Gate", "Building 1 (B1)", "Building 2 (B2)", "Cafeteria", "Parking Lot", "Main Gate"],
+      "schedule": {
+        "all_day": ["08:00", "09:00", "10:00", "11:00", "12:00", "13:00", "14:00", "15:00", "16:00", "17:00", "18:00"]
+      },
+      "frequency": "Every hour, circular route within campus"
+    }
+  ]
+}

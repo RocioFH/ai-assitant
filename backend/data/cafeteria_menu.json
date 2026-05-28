@@ -1,0 +1,29 @@
+{
+  "week_menu": {
+    "Monday": {
+      "breakfast": ["Scrambled Eggs", "Toast", "Fresh Fruit", "Coffee/Tea"],
+      "lunch": ["Grilled Chicken Breast", "Steamed Rice", "Mixed Vegetables", "Tomato Soup"],
+      "snacks": ["Granola Bars", "Fresh Juice", "Cookies"]
+    },
+    "Tuesday": {
+      "breakfast": ["Pancakes with Syrup", "Yogurt Parfait", "Orange Juice"],
+      "lunch": ["Beef Tacos", "Refried Beans", "Corn Salad", "Lime Water"],
+      "snacks": ["Fruit Salad", "Muffins", "Iced Tea"]
+    },
+    "Wednesday": {
+      "breakfast": ["Oatmeal with Berries", "Boiled Eggs", "Green Smoothie"],
+      "lunch": ["Pasta Alfredo", "Garlic Bread", "Caesar Salad", "Minestrone Soup"],
+      "snacks": ["Trail Mix", "Banana Bread", "Lemonade"]
+    },
+    "Thursday": {
+      "breakfast": ["French Toast", "Bacon", "Fresh Fruit Bowl", "Coffee/Tea"],
+      "lunch": ["Fish and Chips", "Coleslaw", "Tartar Sauce", "Clam Chowder"],
+      "snacks": ["Cheese Crackers", "Apple Slices", "Hot Chocolate"]
+    },
+    "Friday": {
+      "breakfast": ["Breakfast Burrito", "Hash Browns", "Tropical Smoothie"],
+      "lunch": ["BBQ Pulled Pork Sandwich", "Sweet Potato Fries", "Garden Salad", "Mushroom Soup"],
+      "snacks": ["Popcorn", "Ice Cream", "Iced Coffee"]
+    }
+  }
+}

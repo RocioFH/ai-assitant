@@ -1,0 +1,114 @@
+{
+  "locations": [
+    {
+      "id": "hr",
+      "name": "HR Module",
+      "building": "Building 1 (B1)",
+      "floor": "2nd Floor",
+      "room": "Room 201-205",
+      "description": "Human Resources department. Handles onboarding, payroll, benefits, and employee relations.",
+      "contact": "hr@tata4.com",
+      "hours": "Mon-Fri, 9:00 AM - 6:00 PM",
+      "coordinates": { "x": 25, "y": 30 }
+    },
+    {
+      "id": "it_support",
+      "name": "IT Support (Hardware/Assets)",
+      "building": "Building 2 (B2)",
+      "floor": "Ground Floor",
+      "room": "Room 104",
+      "description": "IT support for hardware issues, asset management, laptop setup, and network access.",
+      "contact": "itsupport@tata4.com",
+      "hours": "Mon-Fri, 8:00 AM - 7:00 PM",
+      "coordinates": { "x": 65, "y": 35 }
+    },
+    {
+      "id": "badge_office",
+      "name": "Badge Office / Security Desk",
+      "building": "Main Entrance",
+      "floor": "Ground Floor",
+      "room": "Security Gate",
+      "description": "Collect your employee badge here. Bring your official ID and employment letter.",
+      "contact": "security@tata4.com",
+      "hours": "Mon-Fri, 7:00 AM - 8:00 PM",
+      "coordinates": { "x": 50, "y": 90 }
+    },
+    {
+      "id": "nurse",
+      "name": "Medical / Nurse Station",
+      "building": "Building 1 (B1)",
+      "floor": "Ground Floor",
+      "room": "Room 102",
+      "description": "First aid, basic medical assistance, and health consultations.",
+      "contact": "medical@tata4.com",
+      "hours": "Mon-Fri, 8:00 AM - 6:00 PM",
+      "coordinates": { "x": 20, "y": 50 }
+    },
+    {
+      "id": "talent_team",
+      "name": "Talent Team",
+      "building": "Building 1 (B1)",
+      "floor": "3rd Floor",
+      "room": "Room 301-303",
+      "description": "Recruitment, talent acquisition, and career development programs.",
+      "contact": "talent@tata4.com",
+      "hours": "Mon-Fri, 9:00 AM - 6:00 PM",
+      "coordinates": { "x": 25, "y": 20 }
+    },
+    {
+      "id": "parking",
+      "name": "Parking Area",
+      "building": "Outdoor",
+      "floor": "Ground Level",
+      "room": "Zones A, B, C",
+      "description": "Employee parking with zones A (reserved), B (general), and C (visitor). Access with employee badge.",
+      "contact": "facilities@tata4.com",
+      "hours": "24/7",
+      "coordinates": { "x": 80, "y": 75 }
+    },
+    {
+      "id": "odc1",
+      "name": "ODC 1 (Offshore Development Center)",
+      "building": "Building 2 (B2)",
+      "floor": "1st Floor",
+      "room": "Room 110-120",
+      "description": "Restricted access development center. Badge required for entry.",
+      "contact": "odc@tata4.com",
+      "hours": "24/7 (Badge Access)",
+      "coordinates": { "x": 65, "y": 25 }
+    },
+    {
+      "id": "odc2",
+      "name": "ODC 2 (Offshore Development Center)",
+      "building": "Building 2 (B2)",
+      "floor": "2nd Floor",
+      "room": "Room 210-220",
+      "description": "Restricted access development center. Badge required for entry.",
+      "contact": "odc@tata4.com",
+      "hours": "24/7 (Badge Access)",
+      "coordinates": { "x": 65, "y": 15 }
+    },
+    {
+      "id": "trainee_area",
+      "name": "Trainee / New Joiner Area",
+      "building": "Building 1 (B1)",
+      "floor": "1st Floor",
+      "room": "Room 105-108",
+      "description": "Dedicated workspace for new joiners and trainees. Includes orientation room and training labs.",
+      "contact": "training@tata4.com",
+      "hours": "Mon-Fri, 8:00 AM - 6:00 PM",
+      "coordinates": { "x": 25, "y": 45 }
+    },
+    {
+      "id": "cafeteria",
+      "name": "Cafeteria",
+      "building": "Between B1 and B2",
+      "floor": "Ground Floor",
+      "room": "Central Block",
+      "description": "Main dining area with breakfast, lunch, and snack service. Seating capacity: 200.",
+      "contact": "cafeteria@tata4.com",
+      "hours": "Mon-Fri, 7:30 AM - 7:00 PM",
+      "coordinates": { "x": 45, "y": 55 }
+    }
+  ]
+}

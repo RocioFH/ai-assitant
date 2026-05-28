@@ -1,5 +1,21 @@
+# Python
 __pycache__/
-node_modules/
+*.py[cod]
+*$py.class
 venv/
-dist/
 .env
+
+# Node
+node_modules/
+dist/
+*.local
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
